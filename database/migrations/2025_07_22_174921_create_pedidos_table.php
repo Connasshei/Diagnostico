@@ -15,14 +15,17 @@ return new class extends Migration
     {
         Schema::create('pedidos', function (Blueprint $table) {
             $table->id();
-
-            $table->string('estado');   
+        
             $table->date('fecha');
+            $table->integer('cantidad');    
+            $table->unsignedBigInteger('id_inventario');
             $table->unsignedBigInteger('id_cliente');
-
+            $table->unsignedBigInteger('id_empleado');
             $table->timestamps();
 
             $table->foreign('id_cliente')->references('id')->on('clientes')->onDelete('cascade');
+            $table->foreign('id_empleado')->references('id')->on('empleados')->onDelete('cascade');
+            $table->foreign('id_inventario')->references('id')->on('inventarios')->onDelete('cascade');
         });
     }
 

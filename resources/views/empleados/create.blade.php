@@ -35,10 +35,6 @@
                 <input type="text" name="rol" class="form-control" value="{{ old('rol', $empleado->rol ?? '') }}" required>
             </div>
 
-            <div class="form-group col-lg-3 col-sm-12">
-                <label>Id Turno</label>
-                <input type="text" name="id_turno" class="form-control" value="{{ old('id_turno', $empleado->id_turno ?? '') }}">
-            </div>
 
             <div class="form-group gap-2 d-flex col-12 align-items-end justify-content-around">
                 <div class="col-auto">

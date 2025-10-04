@@ -15,8 +15,7 @@
             <tr>
                 <th>id</th>
                 <th>Producto</th>
-                <th>Stock Actual</th>
-                <th>Stock Minimo</th>
+                <th>Stock</th>
                 <th>Precio</th>
             </tr>
         </thead>
@@ -25,8 +24,7 @@
                 <tr>
                     <td>{{$inventario->id}}</td>
                     <td>{{$inventario->producto}}</td>
-                    <td>{{$inventario->stock_anual}}</td>
-                    <td>{{$inventario->stock_minimo}}</td>
+                    <td>{{$inventario->stock}}</td>
                     <td>{{$inventario->precio}}</td>
                     <td>
                         <a href="{{route('inventarios.edit', $inventario)}}" class="btn btn-warning btn-sm">Editar</a>

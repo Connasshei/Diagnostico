@@ -12,7 +12,7 @@
         @method('PUT')
     @endif
     <div class="container">
-        <div class="row">
+<div class="row">
 
 
             <div class="form-group col-lg-4 col-sm-12">
@@ -21,13 +21,23 @@
             </div>
 
             <div class="form-group col-lg-5 col-sm-12">
-                <label>Estado</label>
-                <input type="text" name="estado" class="form-control" value="{{ old('estado', $pedido->estado ?? '') }}" required>
+                <label>Cantidad</label>
+                <input type="text" name="cantidad" class="form-control" value="{{ old('cantidad', $pedido->cantidad ?? '') }}" required>
             </div>
 
             <div class="form-group col-lg-3 col-sm-12">
                 <label>ID Cliente</label>
                 <input type="text" name="id_cliente" class="form-control" value="{{ old('id_cliente', $pedido->id_cliente ?? '') }}" required>
+            </div>
+
+            <div class="form-group col-lg-3 col-sm-12">
+                <label>ID Empleado</label>
+                <input type="text" name="id_empleado" class="form-control" value="{{ old('id_empleado', $pedido->id_empleado ?? '') }}" required>
+            </div>
+
+            <div class="form-group col-lg-3 col-sm-12">
+                <label>ID Producto</label>
+                <input type="text" name="id_inventario" class="form-control" value="{{ old('id_inventario', $pedido->id_inventario ?? '') }}" required>
             </div>
 
             <div class="form-group gap-2 d-flex col-12 align-items-end justify-content-between">

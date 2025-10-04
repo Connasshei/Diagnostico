@@ -25,14 +25,10 @@
             </div>
 
             <div class="form-group col-lg-6 col-sm-12">
-                <label>Stock Anual</label>
-                <input type="number" name="stock_anual" class="form-control" value="{{ old('stock_anual', $inventario->stock_anual ?? '') }}" required>
+                <label>Stock</label>
+                <input type="number" name="stock" class="form-control" value="{{ old('stock', $inventario->stock ?? '') }}" required>
             </div>
 
-            <div class="form-group col-lg-6 col-sm-12">
-                <label>Stock Minimo</label>
-                <input type="number" name="stock_minimo" class="form-control" value="{{ old('stock_minimo', $inventario->stock_minimo ?? '') }}" required>
-            </div>
             <div class="form-group gap-2 d-flex col-12 align-items-end justify-content-around">
                 <div>
                     <button type="submit" class="btn btn-success">{{ isset($inventario) ? 'Actualizar' : 'Guardar' }}</button>

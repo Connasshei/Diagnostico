@@ -46,7 +46,6 @@ class EmpleadoController extends Controller
             'nombre_completo' => 'required',
             'email' => 'required | string ',
             'rol' => 'required | string',
-            'id_turno' => 'required|integer|exists:turnos,id',
         ]);
         Empleado::create($request->all());
         return redirect()->route('empleados.index')->with('success', 'Empleado creado correctamente');
@@ -90,7 +89,6 @@ class EmpleadoController extends Controller
             'nombre_completo' => 'required',
             'email' => 'required| string',
             'rol' => 'required | string',
-            'id_turno' => 'required|integer|exists:turnos,id',
         ]);
         
         $empleado->update($request->all());

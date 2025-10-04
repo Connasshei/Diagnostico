@@ -41,8 +41,7 @@ class InventarioController extends Controller
         //
         $request->validate([
             'producto' => 'required|string|max:100',
-            'stock_anual' => 'required|integer',
-            'stock_minimo' => 'required|integer',
+            'stock' => 'required|integer',
             'precio' => 'required|numeric',
         ]);
         Inventario::create($request->all());
@@ -85,8 +84,7 @@ class InventarioController extends Controller
         //
         $request->validate([
             'producto' => 'required|string|max:100',
-            'stock_anual' => 'required|integer',
-            'stock_minimo' => 'required|integer',
+            'stock' => 'required|integer',
             'precio' => 'required|numeric',
         ]);
         $inventario->update($request->all());

@@ -11,8 +11,7 @@ class Inventario extends Model
 
     protected $fillable = [
         'producto',
-        'stock_anual',
-        'stock_minimo',
+        'stock',
         'precio',
     ];
 }

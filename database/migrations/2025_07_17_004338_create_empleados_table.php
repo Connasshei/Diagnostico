@@ -18,14 +18,12 @@ return new class extends Migration
             $table->integer('ci')->unique();    //SIEMPRE MINUSCULAS EN 
             $table->string('nombre_completo');
             $table->string('email')->unique();
-
             $table->string('rol');
-            $table->unsignedBigInteger('id_turno')->nullable();     //esta es una relación a la otra tabla
+    //esta es una relación a la otra tabla
             //UnsignedBigInteger hace que si o sí entre un entero, sin importar si es texto
 
             $table->timestamps();
-
-            $table->foreign('id_turno')->references('id')->on('turnos')->onDelete('set null');    //ahora esto ancla la variable a la otra tabla (as in sql) clave foranea
+ //ahora esto ancla la variable a la otra tabla (as in sql) clave foranea
         });
     }
 

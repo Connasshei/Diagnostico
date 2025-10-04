@@ -18,7 +18,7 @@ return new class extends Migration
 
             $table->integer('cantidad');
             $table->decimal('subtotal', 8, 2);
-
+            
             $table->unsignedBigInteger('id_pedido');     //esta es una relación a la otra tabla
             $table->unsignedBigInteger('id_inventario');
 

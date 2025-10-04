@@ -15,8 +15,10 @@
             <tr>
                 <th>id</th>
                 <th>Fecha</th>
-                <th>Estado</th>
+                <th>Cantidad</th>
                 <th>ID Cliente</th>
+                <th>ID Producto</th>
+                <th>ID Empleado</th>
             </tr>
         </thead>
         <tbody>
@@ -24,8 +26,10 @@
                 <tr>
                     <td>{{$pedido->id}}</td>
                     <td>{{$pedido->fecha}}</td>
-                    <td>{{$pedido->estado}}</td>
+                    <td>{{$pedido->cantidad}}</td>
                     <td>{{$pedido->cliente->nombre_completo ?? 'Sin Registro'}}</td>
+                    <td>{{$pedido->inventario->producto}}</td>
+                    <td>{{$pedido->empleado->nombre_completo}}</td>
                     <td>
                         <a href="{{route('pedidos.edit', $pedido)}}" class="btn btn-warning btn-sm">Editar</a>
                         <form action="{{route('pedidos.destroy', $pedido)}}" method="POST" style="display: inline-block;">

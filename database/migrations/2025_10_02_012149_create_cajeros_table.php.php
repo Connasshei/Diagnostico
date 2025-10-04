@@ -13,11 +13,14 @@ return new class extends Migration
      */
     public function up()
     {
-        Schema::create('promociones', function (Blueprint $table) {
+        //
+        Schema::create('cajeros', function (Blueprint $table) {
             $table->id();
-            $table->string('tipo_promocion');
-            $table->date('fecha');
-            $table->string('estado');
+            $table->integer('ci')->unique();
+            $table->string('nombre_completo');
+            $table->string('email')->unique();
+            $table->integer('telefono');
+            $table->date('fecha_nacimiento');     
             $table->timestamps();
         });
     }
@@ -29,6 +32,7 @@ return new class extends Migration
      */
     public function down()
     {
-        Schema::dropIfExists('promociones');
+        //
+        Schema::dropIfExists('clientes');
     }
 };

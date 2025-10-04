@@ -18,7 +18,6 @@
                 <th>Nombre Completo</th>
                 <th>Email</th>
                 <th>Rol</th>
-                <th>id_turno</th>
             </tr>
         </thead>
         <tbody>
@@ -29,7 +28,7 @@
                     <td>{{$empleado->nombre_completo}}</td>
                     <td>{{$empleado->email}}</td>
                     <td>{{$empleado->rol}}</td>
-                    <td>{{$empleado->id_turno}}</td>
+
                     <td>
                         <a href="{{route('empleados.edit', $empleado)}}" class="btn btn-warning btn-sm">Editar</a>
                         <form action="{{route('empleados.destroy', $empleado)}}" method="POST" style="display: inline-block;">

@@ -323,12 +323,7 @@ return [
 
         ['header' => 'Administración'],
         [
-            'text' => 'Turnos',
-            'url' => 'turnos',
-            'icon' => 'fas fa-fw fa-user',
-        ],
-        [
-            'text' => 'Empleados',
+            'text' => 'Cajeros',
             'url' => 'empleados',
             'icon' => 'fas fa-fw fa-lock',
         ],
@@ -338,7 +333,7 @@ return [
             'icon' => 'fas fa-fw fa-user',
         ],
         [
-            'text' => 'Inventarios',
+            'text' => 'Productos',
             'url' => 'inventarios',
             'icon' => 'fas fa-fw fa-lock',
         ],
@@ -350,21 +345,6 @@ return [
         [
             'text' => 'Detalles Pedidos',
             'url' => 'detalle_pedidos',
-            'icon' => 'fas fa-fw fa-lock',
-        ],
-        [
-            'text' => 'Ventas',
-            'url' => 'ventas',
-            'icon' => 'fas fa-fw fa-lock',
-        ],
-        [
-            'text' => 'Estudiantes',
-            'url' => 'estudiantes',
-            'icon' => 'fas fa-fw fa-lock',
-        ],
-        [
-            'text' => 'Solicitud Materias',
-            'url' => 'solicitud_materias',
             'icon' => 'fas fa-fw fa-lock',
         ],
     ],

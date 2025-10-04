@@ -11,12 +11,22 @@ class Pedido extends Model
 
     protected $fillable = [
         'fecha',
-        'estado',
+        'cantidad',
         'id_cliente',
+        'id_inventario',
+        'id_empleado',
     ];
 
     public function cliente()
     {
         return $this->belongsTo(Cliente::class, 'id_cliente');
+    }
+    public function inventario()
+    {
+        return $this->belongsTo(Inventario::class, 'id_inventario');
+    }
+    public function empleado()
+    {
+        return $this->belongsTo(Empleado::class, 'id_empleado');
     }
 }

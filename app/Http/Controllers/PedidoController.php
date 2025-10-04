@@ -41,9 +41,11 @@ class PedidoController extends Controller
     {
         //
         $request->validate([
-            'estado' => 'required|string|max:50',
             'fecha' => 'required|date',
+            'cantidad' => 'required|string|max:50',
             'id_cliente' => 'required|integer|exists:clientes,id',
+            'id_inventario' => 'required|integer|exists:inventario,id',
+            'id_empleado' => 'required|integer|exists:empleado,id',
         ]);
         Pedido::create($request->all());
         return redirect()->route('pedidos.index')->with('success', 'Pedido registrado correctamente');
@@ -83,9 +85,11 @@ class PedidoController extends Controller
     {
         //
         $request->validate([
-            'estado' => 'required|string|max:50',
             'fecha' => 'required|date',
+            'cantidad' => 'required|string|max:50',
             'id_cliente' => 'required|integer|exists:clientes,id',
+            'id_inventario' => 'required|integer|exists:inventario,id',
+            'id_empleado' => 'required|integer|exists:empleado,id',
         ]);
         $pedido->update($request->all());
         return redirect()->route('pedidos.index')->with('success', 'Pedido registrado correctamente');
