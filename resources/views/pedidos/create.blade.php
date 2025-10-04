@@ -12,6 +12,7 @@
     @if(isset($pedido))
         @method('PUT')
     @endif
+    <form action=""></form>
     <div class="container">
         <div class="row">
 
